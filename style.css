@@ -1,0 +1,36 @@
+body {
+  background: #0f0f1a;
+  color: #00ffcc;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.game-container {
+  margin-top: 20px;
+}
+
+canvas {
+  background: #111;
+  border: 3px solid #00ffcc;
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  background: #00ffcc;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #00ccaa;
+}
